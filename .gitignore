@@ -1,0 +1,46 @@
+# ---------------------------------------------------------------
+# PRIVATE MATERIAL - never commit or publish
+# ---------------------------------------------------------------
+# Personal knowledge base, raw facts, certificate scans, job
+# research, and the upstream template clone stay local only.
+about_me/
+my_information/
+Certificate/
+companies/
+github/
+resume/
+
+# Personal CV sources and their builds
+cv/archive/
+cv/Al_Ghozali_Ramadhan_CV_*.tex
+cv/Al_Ghozali_Ramadhan_CV_*.pdf
+
+# Local-only notes (the published README.md and AGENTS.md replace these)
+*.private.md
+
+# ---------------------------------------------------------------
+# Build artifacts
+# ---------------------------------------------------------------
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+
+# ---------------------------------------------------------------
+# OS / editor noise
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

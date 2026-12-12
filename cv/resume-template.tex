@@ -1,0 +1,202 @@
+%-------------------------
+% ATS-friendly resume in LaTeX
+% Template: Jake Gutierrez, 2020 (MIT License)
+% Based off of: https://github.com/sb2nov/resume
+% Upstream:     https://github.com/jakegut/resume
+%
+% Compile with pdfLaTeX (Overleaf default) or XeTeX/tectonic.
+% Keep the preamble and the custom macros; edit only the content
+% between \begin{document} and \end{document}.
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+% ATS: pdfLaTeX needs this Unicode map. XeTeX has no \pdfglyphtounicode,
+% so the guard below keeps the file building on both engines.
+\ifdefined\pdfglyphtounicode\else\def\pdfglyphtounicode#1#2{}\fi
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure the generated PDF is machine readable / ATS parsable
+\ifdefined\pdfgentounicode\pdfgentounicode=1\fi
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% Keep the links real: recruiters and ATS parsers both read this line.
+\begin{center}
+    \textbf{\Huge \scshape Your Name} \\ \vspace{1pt}
+    \small +1 555 000 0000 $|$ \href{mailto:you@example.com}{\underline{you@example.com}} $|$
+    \href{https://linkedin.com/in/your-handle}{\underline{linkedin.com/in/your-handle}} $|$
+    \href{https://github.com/your-handle}{\underline{github.com/your-handle}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Your University}{City, Country}
+      {Bachelor of Science in Computer Science}{Aug. 2021 -- May 2025}
+    \resumeSubheading
+      {Your Previous School}{City, Country}
+      {Relevant Diploma or Degree}{Aug. 2018 -- May 2021}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Job Title}{June 2024 -- Present}
+      {Company Name}{City, Country}
+      \resumeItemListStart
+        \resumeItem{Built a REST API with FastAPI and PostgreSQL that serves data to an internal dashboard}
+        \resumeItem{Shipped a feature end to end, from schema design to React frontend and Docker deployment}
+        \resumeItem{Reduced page load time by 40\% by adding caching and cutting render-blocking requests}
+      \resumeItemListEnd
+
+% -----------Multiple positions at one employer-----------
+%    \resumeSubSubheading
+%     {Previous Job Title}{Oct. 2022 - May 2024}
+%     \resumeItemListStart
+%        \resumeItem{Describe the earlier role here}
+%     \resumeItemListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+      {Internship or Part-time Role}{Sep. 2023 -- Dec. 2023}
+      {Company Name}{City, Country}
+      \resumeItemListStart
+        \resumeItem{Automated a weekly report, replacing a manual spreadsheet process}
+        \resumeItem{Troubleshot hardware and software issues for 200+ staff and students}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Project Name} $|$ \emph{Python, Flask, React, PostgreSQL, Docker}}{June 2024 -- Present}
+          \resumeItemListStart
+            \resumeItem{Developed a full-stack web application with a Flask REST API and a React frontend}
+            \resumeItem{Implemented OAuth login and role-based access control}
+            \resumeItem{Used Celery and Redis for asynchronous background jobs}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Another Project} $|$ \emph{Spigot API, Java, Maven, GitHub Actions}}{May 2022 -- May 2024}
+          \resumeItemListStart
+            \resumeItem{Built a Minecraft server plugin with 2K+ downloads and a 4.5/5 average rating}
+            \resumeItem{Added continuous delivery with GitHub Actions on every tagged release}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, C/C++, SQL (Postgres), JavaScript, HTML/CSS} \\
+     \textbf{Frameworks}{: React, Node.js, Flask, JUnit, FastAPI} \\
+     \textbf{Developer Tools}{: Git, Docker, GitHub Actions, Google Cloud Platform, VS Code, IntelliJ} \\
+     \textbf{Libraries}{: pandas, NumPy, Matplotlib}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
